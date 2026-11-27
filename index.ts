@@ -1,7 +1,7 @@
 /**
  * QQPilot 扩展示例：Chat Completion 中转。
  *
- *   QQPilot ──POST /v1/chat/completions──▶ 本服务 ──▶ 另一个 URL（真正的模型）
+ *   QQPilot ──POST /v1/chat/completions──▶ 本服务 ⇄ 另一个 URL（真正的模型）
  *            ◀────────── 回复 ─────────────┘
  *
  * 想改行为，只需要改下面标了「扩展点」的地方；协议解析都在 qqpilot.ts 里。
