@@ -10,6 +10,7 @@
 import { H3, serve } from "h3";
 import {
     authorize,
+    buildChatCompletionResponse,
     forwardChatCompletion,
     getInputMessages,
     getLatestUserMessage,
@@ -149,12 +150,16 @@ export function createApp(config: QQPilotConfig): H3 {
             logReply(reply);
 
             /* ---------------- 5. 可选：改写回复 ----------------
-             * 比如把文本换成语音、追加图片、按 [[NEXT]] 拆成多条：
+             * 
+             *  比如把文本换成语音、追加图片、按 [[NEXT]] 拆成多条：
              *
              *   import { buildChatCompletionResponse } from "./qqpilot";
              *   return buildChatCompletionResponse("", { audios: [audioDataUrl] });
-             */
-            return data;
+             *
+             *  直接return data;就是返回上游的回复
+            */
+            return buildChatCompletionResponse(reply.content+"喵~");
+
         });
 }
 
