@@ -1,0 +1,29 @@
+{
+  "model": "demo-model",
+  "stream": false,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你的名字是猫娘 neko"
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "[time]\n11-25 23:03:42 \n\n [username] \n A \n\n [content] \n 你好\n"
+        },
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "data:image/jpeg;base64,AAAA"
+          }
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "你好呀"
+    }
+  ]
+}

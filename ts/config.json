@@ -1,0 +1,12 @@
+{
+  "host": "127.0.0.1",
+  "port": 9600,
+  "token": "",
+  "upstream": {
+    "server": "https://api.deepseek.com",
+    "apiKey": "",
+    "model": "",
+    "timeoutSeconds": 300,
+    "headers": {}
+  }
+}
